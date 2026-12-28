@@ -2,3 +2,4 @@
 # Format: DEVICE-ID|YYYY-MM-DD # Note  (date না দিলে Lifetime)
 
 
+DEV-25DB-E9E8|2027-01-27
